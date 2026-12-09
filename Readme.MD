@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Mayank Mishra</h1>
 
-- 🔭 Staff Engineer @**[Atlassian](https://www.atlassian.com/#teamwork)**
+- 🔭 Head of Engineering @**[Navanta AI](https://navanta.ai/)**
 
-- 📫 How to reach me **nitb.scholar@gmail.com**
+- 📫 How to reach me **mayank2103@gmail.com**
 
 ### Connect
 
