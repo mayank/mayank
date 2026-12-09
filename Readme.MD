@@ -74,11 +74,6 @@ const mayank: Engineer = {
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mayank/mayank/master/profile-summary-card-output/tokyonight/3-stats.svg" height="170" />
-  <img src="https://raw.githubusercontent.com/mayank/mayank/master/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mayank/mayank/master/profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="170" />
   <img src="https://raw.githubusercontent.com/mayank/mayank/master/profile-summary-card-output/tokyonight/4-productive-time.svg" height="170" />
 </p>
 
