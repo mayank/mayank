@@ -65,28 +65,6 @@ const mayank: Engineer = {
   </tr>
 </table>
 
-### 🏗️ How I think about a system
-
-```mermaid
-flowchart LR
-    U([Users / Clients]) --> FE[Next.js Portals]
-    FE --> GW{{API Gateway · Auth · RBAC}}
-    GW --> SVC[NestJS Services]
-    SVC --> Q[[BullMQ / Events]]
-    Q --> AG[AI Agents · Claude + MCP tools]
-    AG --> RE[Rule & Scoring Engine]
-    SVC --> DB[(PostgreSQL)]
-    RE --> LH[(Lakehouse · Databricks)]
-    LH --> AG
-    subgraph Platform [Kubernetes · Helm · Argo CD · Kargo · Terraform]
-      SVC
-      Q
-      AG
-      RE
-    end
-    OBS[[OpenTelemetry · SigNoz]] -.observes.-> Platform
-```
-
 ---
 
 ### 🛠️ Tech stack
