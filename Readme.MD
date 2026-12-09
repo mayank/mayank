@@ -40,33 +40,6 @@ const mayank: Engineer = {
 
 ---
 
-### 🧭 What I architect
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 Agentic AI Platforms</h4>
-      Multi-agent orchestration on Claude, tool use via <b>MCP</b> servers, evaluation loops, and guardrails — LLMs treated as unreliable dependencies with retries, tracing and fallbacks.
-    </td>
-    <td width="50%" valign="top">
-      <h4>☸️ Platform & GitOps</h4>
-      Kubernetes on Azure with <b>Terraform</b>, <b>Helm</b>, <b>Argo CD</b> and <b>Kargo</b> promotion pipelines — one-click environments, policy-as-code, multi-tenant client clusters.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧱 Backend Systems</h4>
-      <b>NestJS</b> service meshes on PostgreSQL, Redis and BullMQ queues; contract-first APIs, RBAC/auth, idempotent workers and migration-safe schemas.
-    </td>
-    <td width="50%" valign="top">
-      <h4>📊 Data & Decision Intelligence</h4>
-      Lakehouse pipelines on <b>Databricks</b>, DuckDB-on-Postgres analytics, Superset, rule & scoring engines that turn raw ERP data into decisions.
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🛠️ Tech stack
 
 **Languages & Frameworks**
