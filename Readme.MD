@@ -40,39 +40,6 @@ const mayank: Engineer = {
 
 ---
 
-### 🛠️ Tech stack
-
-**Languages & Frameworks**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,nextjs,react,vite,tailwind,python,rust,php,java&perline=12" />
-</p>
-
-**Data, Cloud & Platform**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,docker,kubernetes,terraform,azure,githubactions,linux,git&perline=12" />
-</p>
-
-**AI & Ops**
-
-<p>
-  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/OpenAI-API-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Argo%20CD-GitOps-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kargo-Promotions-1E88E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Helm-Charts-0F1689?style=flat-square&logo=helm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Databricks-Lakehouse-FF3621?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/DuckDB-Analytics-FFF000?style=flat-square&logo=duckdb&logoColor=black" />
-  <img src="https://img.shields.io/badge/Superset-BI-20A6C9?style=flat-square&logo=apachesuperset&logoColor=white" />
-  <img src="https://img.shields.io/badge/BullMQ-Queues-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-Tracing-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" />
-  <img src="https://img.shields.io/badge/SigNoz-Observability-F25733?style=flat-square" />
-</p>
-
----
-
 ### 📐 Engineering principles I lead with
 
 | | Principle | In practice |
