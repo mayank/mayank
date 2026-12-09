@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 */12 * * *" # twice a day
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [".github/workflows/profile-cards.yml", "Readme.MD"]
 
 permissions:
   contents: write
